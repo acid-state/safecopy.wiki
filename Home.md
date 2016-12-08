@@ -4,7 +4,8 @@ Welcome to the safecopy wiki!
 
 If you have a parameterized type such as
 
-    data UserProfile capability = UserProfile { _groups :: Set (GroupID, capability) ... }
+    data UserProfile capability
+      = UserProfile { _groups :: Set (GroupID, capability) ... }
 
 when you try to
 
